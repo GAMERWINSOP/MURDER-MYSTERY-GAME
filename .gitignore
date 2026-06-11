@@ -1,0 +1,8 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated hidden files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,77 @@
+{
+    "victims": [
+        {
+            "name": "Lord Blackwood",
+            "description": "A wealthy but cruel estate owner",
+            "weapon": "a bronze candlestick",
+            "room": "the study",
+            "crime_scene": "A grand mahogany desk sits overturned. Papers are scattered across the floor. Lord Blackwood's body lies near the fireplace, struck from behind. A single candlestick rests on the rug, wiped clean. The window is slightly ajar."
+        },
+        {
+            "name": "Lady Davenport",
+            "description": "A mysterious socialite with powerful connections",
+            "weapon": "a jewelled letter opener",
+            "room": "the conservatory",
+            "crime_scene": "Potted plants lie knocked over. Lady Davenport's body is slumped over a marble table, a jewelled letter opener buried in her back. A single silk glove rests nearby. The French doors leading to the garden are wide open."
+        },
+        {
+            "name": "Mr. Sterling",
+            "description": "A ruthless businessman with many enemies",
+            "weapon": "a heavy marble bust",
+            "room": "the library",
+            "crime_scene": "Bookshelves have been ransacked. Mr. Sterling's body lies at the foot of a ladder, a marble bust of Shakespeare shattered beside him. A wall safe hangs open, completely empty."
+        }
+    ],
+    "suspects": [
+        {
+            "name": "Colonel Mustard",
+            "occupation": "Retired military officer",
+            "alibi": "I was in the library reading war memoirs.",
+            "secret": "He owes a fortune to the victim from a gambling debt.",
+            "truth": "I was in the library, but I also snuck out to burn an I.O.U.",
+            "lie": "I was polishing my medals in the study. Ask the butler."
+        },
+        {
+            "name": "Professor Plum",
+            "occupation": "Archaeology professor",
+            "alibi": "I was cataloguing artifacts in the drawing room.",
+            "secret": "The victim was blackmailing him over a fake artifact he sold.",
+            "truth": "I was in the drawing room, terrified the blackmail would go public.",
+            "lie": "I was in the conservatory examining a rare vase. Alone."
+        },
+        {
+            "name": "Miss Scarlet",
+            "occupation": "Actress and socialite",
+            "alibi": "I was rehearsing lines in the ballroom.",
+            "secret": "The victim was her secret ex-lover who threatened her career.",
+            "truth": "I was in the ballroom, but I saw someone leave the study at 10pm.",
+            "lie": "I was on a phone call with my agent the whole time."
+        }
+    ],
+    "clues": [
+        "A torn piece of fabric caught on the window latch \u2014 dark wool, military grade.",
+        "A charred envelope in the fireplace. Only the recipient's name is readable: 'Professor Plum'.",
+        "A faint lipstick stain on a glass near the desk \u2014 shade 'Crimson Rose', worn only by Miss Scarlet.",
+        "Footprints in the garden outside the window. The shoe tread matches army-issue boots.",
+        "A crumpled letter in Plum's handwriting: 'I will not be blackmailed any longer.'",
+        "A theatre ticket stub from the night of the murder \u2014 Miss Scarlet's alibi row was empty."
+    ],
+    "clue_suspect_links": [0, 1, 2, 0, 1, 2],
+    "contradictions": [
+        {
+            "clue_index": 3,
+            "suspect_index": 0,
+            "explanation": "Colonel Mustard claims he was in the library all evening, yet army-issue boot prints are found directly outside the study window."
+        },
+        {
+            "clue_index": 4,
+            "suspect_index": 1,
+            "explanation": "Professor Plum says he spent the evening cataloguing artifacts, but a crumpled blackmail note in his own handwriting was found at the crime scene."
+        },
+        {
+            "clue_index": 5,
+            "suspect_index": 2,
+            "explanation": "Miss Scarlet claims she was alone in the ballroom rehearsing lines, yet a theatre ticket stub shows she had a reserved seat that stayed empty."
+        }
+    ]
+}
